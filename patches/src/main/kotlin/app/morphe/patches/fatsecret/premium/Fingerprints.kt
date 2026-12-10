@@ -34,17 +34,17 @@ object IsInvalidSubscriptionFingerprint : Fingerprint(
 )
 
 /**
- * Matches `InvalidSubscriptionDialog$a.a(i0, ln/a)` — shows the
- * "could not verify purchase" dialog. Single show entry used by
- * every premium feature (28 call sites).
- * (Was `jn/a` in 11.8.2.1; R8 renamed the arg class in 11.10.0.3,
- * same show-dialog body.)
+ * Matches `InvalidSubscriptionDialog$a.a(i0, tn/a)` — shows the
+ * "could not verify purchase" dialog. Single show entry reused by
+ * the premium features.
+ * (Callback arg class: `jn/a` in 11.8.2.1, `ln/a` in 11.10.0.3,
+ * `tn/a` in 11.10.2.1 — R8 renamed it again, same show-dialog body.)
  */
 object InvalidSubscriptionDialogFingerprint : Fingerprint(
     definingClass = "Lcom/fatsecret/android/dialogs/InvalidSubscriptionDialog\$a;",
     name = "a",
     returnType = "V",
-    parameters = listOf("Landroidx/fragment/app/i0;", "Lln/a;"),
+    parameters = listOf("Landroidx/fragment/app/i0;", "Ltn/a;"),
 )
 
 /**
