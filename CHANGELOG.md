@@ -1,3 +1,14 @@
+## [1.29.4-dev.2](https://github.com/kondratjev/morphe-patches/compare/v1.29.4-dev.1...v1.29.4-dev.2) (2026-12-10)
+
+### 🐛 Bug Fixes
+
+* fail loudly in single-target analytics patches ([575b1bc](https://github.com/kondratjev/morphe-patches/commit/575b1bc47e15f4dc4ff56a3da371d7156a777075)), closes [#92](https://github.com/kondratjev/morphe-patches/issues/92)
+
+### 🚀 Updated App Support
+
+* **medisafe:** update to 9.53.0 ([17f746f](https://github.com/kondratjev/morphe-patches/commit/17f746fff2776b9ff4024534aa3dba88f6878331))
+* **pillo:** update to 0.6.30 ([772e32e](https://github.com/kondratjev/morphe-patches/commit/772e32ee2458fe64f3a563ac7e085f5023d2e081))
+
 ## [1.29.4-dev.1](https://github.com/kondratjev/morphe-patches/compare/v1.29.3...v1.29.4-dev.1) (2026-12-10)
 
 ### 🐛 Bug Fixes
