@@ -27,8 +27,11 @@ PKG_RE = re.compile(r'packageName\s*=\s*"([^"]+)"')
 TARGET_RE = re.compile(r'AppTarget\("([^"]+)"\)')
 DATE_FMT = re.compile(r"^\d{4}\.\d{2}\.\d{2}-release$")
 # Play embeds version history; current release is the newest entry.
-# Anchor shape: "..."]]],"VERSION",null,null,null,...
-ANCHOR_RE = re.compile(r'"\]\]\],"([^"]{1,32})",null,null,null')
+# Anchor shape: "..."]]],"VERSION",null,...
+# (Tail after the first null varies by app — SoundCloud has
+# `,null,[[...feature flags...]]` — so do not pin further fields;
+# history entries are older, and the max wins anyway.)
+ANCHOR_RE = re.compile(r'"\]\]\],"([^"]{1,32})",null')
 TRI_RE = re.compile(r'\[\[\["([\w.\-() ]+)"\]\]')
 
 # Last patchable version per app: newer builds ship PairIP's native VM
