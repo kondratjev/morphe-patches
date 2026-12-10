@@ -35,9 +35,15 @@ TRI_RE = re.compile(r'\[\[\["([\w.\-() ]+)"\]\]')
 # (libpairipcore.so), which enforces the license natively and cannot be
 # patched around — resigning only earns the Play paywall intent.
 # Lifesum 20.9+ (#81), Lyfta 1.617+ (see #57).
+# Parcels 4.x instead verifies a Play Integrity token server-side;
+# resigned installs fail the certificate verdict and get no session.
 CAPPED = {
     "com.sillens.shapeupclub": ("20.8.0", "PairIP native VM from 20.9"),
     "com.lyfta": ("1.614", "PairIP native VM from 1.617"),
+    "com.brightstripe.parcels": (
+        "3.0.11",
+        "Play Integrity server verification from 4.0",
+    ),
 }
 
 
