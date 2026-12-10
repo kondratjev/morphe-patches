@@ -226,6 +226,32 @@
       "options": []
     },
     {
+      "name": "Ignore device limit",
+      "description": "Skips the device registration handshake at sign-in and ignores the past-limit state, so signing in on a new device is not refused and an existing session is not revoked on configuration refresh. This install stays unregistered in SoundCloud's device list.",
+      "default": true,
+      "dependencies": [],
+      "compatiblePackages": [
+        {
+          "packageName": "com.soundcloud.android",
+          "name": "SoundCloud",
+          "description": null,
+          "apkFileType": null,
+          "appIconColor": "#FF5500",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "2026.12.04-release",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "MicroG support",
       "description": "Fixes Google sign-in and sync on patched builds: routes Google services through MicroG-RE and reports the original certificate to Firebase. Requires MicroG-RE with a Google account.",
       "default": false,
