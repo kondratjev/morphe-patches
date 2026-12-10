@@ -1,3 +1,13 @@
+## [1.30.0-dev.1](https://github.com/kondratjev/morphe-patches/compare/v1.29.4-dev.4...v1.30.0-dev.1) (2026-12-10)
+
+### 🐛 Bug Fixes
+
+* **pillo:** stop profile callback resetting settings ([daaa7f7](https://github.com/kondratjev/morphe-patches/commit/daaa7f729d28355b20d1a3eab6e06df916e9248d))
+
+### ✨ New Features
+
+* **soundcloud:** ignore device limit; preserve analytics shutdown ([9d46daf](https://github.com/kondratjev/morphe-patches/commit/9d46dafa6bda2b5a8b34f323fccaa178873d91d7))
+
 ## [1.29.4-dev.4](https://github.com/kondratjev/morphe-patches/compare/v1.29.4-dev.3...v1.29.4-dev.4) (2026-12-10)
 
 ### 🚀 Updated App Support

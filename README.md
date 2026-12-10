@@ -19,7 +19,7 @@ Or manually add this repository URL in Morphe Manager → Sources:
 ## 🩹 Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.29.4-dev.4](https://github.com/kondratjev/morphe-patches/releases/tag/v1.29.4-dev.4)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;21 patches total
+> **[v1.30.0-dev.1](https://github.com/kondratjev/morphe-patches/releases/tag/v1.30.0-dev.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;22 patches total
 <details open>
 <summary>📦 Pillo&nbsp;&nbsp;•&nbsp;&nbsp;4 patches</summary>
 <br>
@@ -39,7 +39,7 @@ Or manually add this repository URL in Morphe Manager → Sources:
 </details>
 
 <details open>
-<summary>📦 SoundCloud&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
+<summary>📦 SoundCloud&nbsp;&nbsp;•&nbsp;&nbsp;4 patches</summary>
 <br>
 
 **🎯 Supported versions:**
@@ -52,6 +52,7 @@ Or manually add this repository URL in Morphe Manager → Sources:
 | [Disable analytics](#disable-analytics) | Disables SoundCloud's analytics. |  |
 | [Disable consent popup](#disable-consent-popup) | Disables the OneTrust consent/cookies popup on first launch. |  |
 | [Enable SoundCloud Go](#enable-soundcloud-go) | Enables SoundCloud Go premium features. |  |
+| [Ignore device limit](#ignore-device-limit) | Skips the device registration handshake at sign-in and ignores the past-limit state, so signing in on a new device is not refused and an existing session is not revoked on configuration refresh. This install stays unregistered in SoundCloud's device list. |  |
 
 </details>
 
