@@ -1,3 +1,9 @@
+## [1.29.4-dev.3](https://github.com/kondratjev/morphe-patches/compare/v1.29.4-dev.2...v1.29.4-dev.3) (2026-12-10)
+
+### 🐛 Bug Fixes
+
+* **parcels:** note 3.0.11 as max supported version ([2d23526](https://github.com/kondratjev/morphe-patches/commit/2d235262b2d14b001220fda568747efd525c732e))
+
 ## [1.29.4-dev.2](https://github.com/kondratjev/morphe-patches/compare/v1.29.4-dev.1...v1.29.4-dev.2) (2026-12-10)
 
 ### 🐛 Bug Fixes
