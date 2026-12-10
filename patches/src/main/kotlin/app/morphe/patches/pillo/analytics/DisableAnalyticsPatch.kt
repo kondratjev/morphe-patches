@@ -12,6 +12,6 @@ val disableAnalyticsPatch = bytecodePatch(
     compatibleWith(COMPATIBILITY_PILLO)
 
     execute {
-        TrackersInitializerCreateFingerprint.methodOrNull?.returnEarly()
+        TrackersInitializerCreateFingerprint.method.returnEarly()
     }
 }

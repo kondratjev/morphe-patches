@@ -12,6 +12,6 @@ val disableAnalyticsPatch = bytecodePatch(
     compatibleWith(COMPATIBILITY_SOUNDCLOUD)
 
     execute {
-        HandleMessageFingerprint.methodOrNull?.returnEarly()
+        HandleMessageFingerprint.method.returnEarly()
     }
 }
