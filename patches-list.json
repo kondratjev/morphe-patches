@@ -257,7 +257,9 @@
       "name": "Support patched YouTube Music",
       "description": "Points the workout music button at a patched YouTube Music app instead of the stock package, so the button opens it.",
       "default": true,
-      "dependencies": [],
+      "dependencies": [
+        "ResourcePatch"
+      ],
       "compatiblePackages": [
         {
           "packageName": "com.lyfta",
