@@ -25,16 +25,17 @@ object IsPremiumUserFingerprint : Fingerprint(
 )
 
 /**
- * Matches `ysb.r0()` in Lyfta 1.614 — reads the "SUBSCRIPTION" value
- * from the session manager (`SessionManager.getValue("SUBSCRIPTION",
- * null)`). Forcing "premium" covers every reader comparing the tier
- * string (premium button label, profile sync, inline `== "premium"`
- * gates — R8 inlined the old `isPremiumUser` gate in 1.612).
- * (Was `zob` in 1.612; `ysb` in 1.614, same logic.)
+ * Matches `uzc.s0()` in Lyfta 1.621 — returns the "SUBSCRIPTION"
+ * session value (`r46.g(o3b.Companion, "SUBSCRIPTION", null)`).
+ * Forcing "premium" covers every reader comparing the tier string
+ * against `zg2.SUBSCRIPTION_PREMIUM` ("premium" — premium button
+ * label, profile sync, inline gates; R8 inlined the old `isPremiumUser`
+ * gate in 1.612).
+ * (Was `zob.r0` in 1.612; `ysb.r0` in 1.614; `uzc.s0` in 1.621, same logic.)
  */
 object LocalAccessStateFingerprint : Fingerprint(
-    definingClass = "Lysb;",
-    name = "r0",
+    definingClass = "Luzc;",
+    name = "s0",
     returnType = "Ljava/lang/String;",
     parameters = listOf(),
 )
