@@ -33,6 +33,11 @@ val unlockPremiumPatch = bytecodePatch(
 
         // Block Adapty SDK init (subscription/paywall tracking).
         AdaptyInitializerCreateFingerprint.method.returnEarly()
+
+        // The Adapty profile callback receives the raw billing booleans and
+        // resets settings (daily interrupt, watch notifications) when the
+        // premium flag is false, bypassing the setters. Force it true.
+        ProfileCallbackFingerprint.method.addInstruction(0, "const/4 p1, 0x1")
     }
 }
 

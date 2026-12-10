@@ -55,6 +55,23 @@ object SubscriptionStateProviderConstructorFingerprint : Fingerprint(
 )
 
 /**
+ * Matches `SubscriptionStateProvider._init_$lambda$0(SubscriptionStateProvider, boolean, boolean)`
+ * — the Adapty profile callback receiving the raw billing booleans.
+ * On a false premium flag it resets daily interrupt settings and
+ * disables watch notifications, bypassing the setters above.
+ */
+object ProfileCallbackFingerprint : Fingerprint(
+    definingClass = "Lxyz/rtrvr/pillo/data/subscription/SubscriptionStateProvider;",
+    name = "_init_\$lambda\$0",
+    returnType = "Lkotlin/Unit;",
+    parameters = listOf(
+        "Lxyz/rtrvr/pillo/data/subscription/SubscriptionStateProvider;",
+        "Z",
+        "Z",
+    ),
+)
+
+/**
  * Matches `AdaptyInitializer.create(Context)` — initializes Adapty SDK
  * (subscription/paywall tracking). Lives in premium patch because
  * Adapty is a subscription SDK, not analytics.
