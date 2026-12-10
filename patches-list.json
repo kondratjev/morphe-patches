@@ -56,7 +56,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "0.6.28",
+              "version": "0.6.30",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -188,7 +188,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "0.6.28",
+              "version": "0.6.30",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -242,7 +242,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "0.6.28",
+              "version": "0.6.30",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -516,7 +516,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "0.6.28",
+              "version": "0.6.30",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
