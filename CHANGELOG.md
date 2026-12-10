@@ -1,3 +1,14 @@
+## [1.29.4-dev.1](https://github.com/kondratjev/morphe-patches/compare/v1.29.3...v1.29.4-dev.1) (2026-12-10)
+
+### 🐛 Bug Fixes
+
+* **lyfta:** make patched YouTube Music button work on 1.614 ([2e20540](https://github.com/kondratjev/morphe-patches/commit/2e205402dcf475b4141e1872669677ac1e6244d1)), closes [#92](https://github.com/kondratjev/morphe-patches/issues/92)
+
+### 🚀 Updated App Support
+
+* **fatsecret:** update to 11.11.0.1 ([5c2ca4b](https://github.com/kondratjev/morphe-patches/commit/5c2ca4be68868574562511ab6fff1f8c7bdccfe9))
+* **yazio:** update to 26.49.0 ([197cc21](https://github.com/kondratjev/morphe-patches/commit/197cc21a989e78acd108d0b362011a04a4722611)), closes [#87](https://github.com/kondratjev/morphe-patches/issues/87)
+
 ## [1.29.3](https://github.com/kondratjev/morphe-patches/compare/v1.29.2...v1.29.3) (2026-11-26)
 
 ### 🐛 Bug Fixes

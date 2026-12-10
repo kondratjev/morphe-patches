@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-11-26T09:52:50",
-  "description": "## [1.29.3](https://github.com/kondratjev/morphe-patches/compare/v1.29.2...v1.29.3) (2026-11-26)\n\n### 🐛 Bug Fixes\n\n* **lyfta:** note 1.614 as max supported version ([769512d](https://github.com/kondratjev/morphe-patches/commit/769512de0444b187e58f9c24de6ddbfa7f747d16))\n\n### 🚀 Updated App Support\n\n* **lyfta:** update to 1.614 ([969ae57](https://github.com/kondratjev/morphe-patches/commit/969ae57a1e843989f8547380f6f0bff45c5dad1f))",
-  "download_url": "https://github.com/kondratjev/morphe-patches/releases/download/v1.29.3/patches-1.29.3.mpp",
+  "created_at": "2026-12-10T18:35:00",
+  "description": "## [1.29.4-dev.1](https://github.com/kondratjev/morphe-patches/compare/v1.29.3...v1.29.4-dev.1) (2026-12-10)\n\n### 🐛 Bug Fixes\n\n* **lyfta:** make patched YouTube Music button work on 1.614 ([2e20540](https://github.com/kondratjev/morphe-patches/commit/2e205402dcf475b4141e1872669677ac1e6244d1)), closes [#92](https://github.com/kondratjev/morphe-patches/issues/92)\n\n### 🚀 Updated App Support\n\n* **fatsecret:** update to 11.11.0.1 ([5c2ca4b](https://github.com/kondratjev/morphe-patches/commit/5c2ca4be68868574562511ab6fff1f8c7bdccfe9))\n* **yazio:** update to 26.49.0 ([197cc21](https://github.com/kondratjev/morphe-patches/commit/197cc21a989e78acd108d0b362011a04a4722611)), closes [#87](https://github.com/kondratjev/morphe-patches/issues/87)",
+  "download_url": "https://github.com/kondratjev/morphe-patches/releases/download/v1.29.4-dev.1/patches-1.29.4-dev.1.mpp",
   "signature_download_url": "",
-  "version": "1.29.3"
+  "version": "1.29.4-dev.1"
 }

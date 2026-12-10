@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.29.3",
+  "version": "1.29.4-dev.1",
   "patches": [
     {
       "name": "Change version code",
@@ -110,7 +110,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "11.10.0.3",
+              "version": "11.11.0.1",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -162,7 +162,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "11.10.0.3",
+              "version": "11.11.0.1",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -320,7 +320,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "11.10.0.3",
+              "version": "11.11.0.1",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
