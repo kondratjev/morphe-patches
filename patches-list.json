@@ -475,7 +475,7 @@
     },
     {
       "name": "Unlock Premium",
-      "description": "Unlocks premium features.",
+      "description": "Unlocks premium features (3.0.11 max — 4.x verifies Play Integrity server-side and rejects resigned installs).",
       "default": true,
       "dependencies": [
         "RawResourcePatch"
