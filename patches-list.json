@@ -542,7 +542,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "26.47.2",
+              "version": "26.49.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
