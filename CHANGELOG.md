@@ -1,3 +1,9 @@
+## [1.29.4-dev.4](https://github.com/kondratjev/morphe-patches/compare/v1.29.4-dev.3...v1.29.4-dev.4) (2026-12-10)
+
+### 🚀 Updated App Support
+
+* **soundcloud:** update to 2026.12.04-release ([2b71984](https://github.com/kondratjev/morphe-patches/commit/2b719849ac5c9a464f859b5690c9931e32ef6279))
+
 ## [1.29.4-dev.3](https://github.com/kondratjev/morphe-patches/compare/v1.29.4-dev.2...v1.29.4-dev.3) (2026-12-10)
 
 ### 🐛 Bug Fixes
