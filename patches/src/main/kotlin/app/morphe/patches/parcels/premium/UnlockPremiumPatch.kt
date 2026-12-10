@@ -13,7 +13,7 @@ import app.morphe.patches.all.misc.jsbundle.jsBundlePatch
 @Suppress("unused")
 val unlockPremiumPatch = rawResourcePatch(
     name = "Unlock Premium",
-    description = "Unlocks premium features.",
+    description = "Unlocks premium features (3.0.11 max — 4.x verifies Play Integrity server-side and rejects resigned installs).",
 ) {
     compatibleWith(COMPATIBILITY_PARCELS)
 

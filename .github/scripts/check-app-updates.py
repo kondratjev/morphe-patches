@@ -8,6 +8,7 @@ Prints a JSON summary, writes nothing. Used by CI
 (.github/workflows/check-updates.yml). Downloading lives in
 download-all-apks.py; bumping Constants.kt is always manual.
 """
+
 import argparse
 import glob
 import json
@@ -24,18 +25,36 @@ PLAY_URL = "https://play.google.com/store/apps/details?id={pkg}&hl=en&gl=US"
 
 PKG_RE = re.compile(r'packageName\s*=\s*"([^"]+)"')
 TARGET_RE = re.compile(r'AppTarget\("([^"]+)"\)')
-DATE_FMT = re.compile(r'^\d{4}\.\d{2}\.\d{2}-release$')
+DATE_FMT = re.compile(r"^\d{4}\.\d{2}\.\d{2}-release$")
 # Play embeds version history; current release is the newest entry.
-# Anchor shape: "..."]]],"VERSION",null,null,null,...
-ANCHOR_RE = re.compile(r'"\]\]\],"([^"]{1,32})",null,null,null')
+# Anchor shape: "..."]]],"VERSION",null,...
+# (Tail after the first null varies by app — SoundCloud has
+# `,null,[[...feature flags...]]` — so do not pin further fields;
+# history entries are older, and the max wins anyway.)
+ANCHOR_RE = re.compile(r'"\]\]\],"([^"]{1,32})",null')
 TRI_RE = re.compile(r'\[\[\["([\w.\-() ]+)"\]\]')
+
+# Last patchable version per app: newer builds ship PairIP's native VM
+# (libpairipcore.so), which enforces the license natively and cannot be
+# patched around — resigning only earns the Play paywall intent.
+# Lifesum 20.9+ (#81), Lyfta 1.617+ (see #57).
+# Parcels 4.x instead verifies a Play Integrity token server-side;
+# resigned installs fail the certificate verdict and get no session.
+CAPPED = {
+    "com.sillens.shapeupclub": ("20.8.0", "PairIP native VM from 20.9"),
+    "com.lyfta": ("1.614", "PairIP native VM from 1.617"),
+    "com.brightstripe.parcels": (
+        "3.0.11",
+        "Play Integrity server verification from 4.0",
+    ),
+}
 
 
 def _vkey(v):
     v = v.strip()
     if DATE_FMT.match(v):
         return (1, (int(v[0:4]), int(v[5:7]), int(v[8:10])))
-    return (0, tuple(int(p) for p in re.findall(r'\d+', v)) or (0,))
+    return (0, tuple(int(p) for p in re.findall(r"\d+", v)) or (0,))
 
 
 def _same_style(a, b):
@@ -86,9 +105,14 @@ def apkget_mirrors(pkg, version):
     if shutil.which("apkget") is None:
         return None
     try:
-        out = subprocess.run(["apkget", "list", pkg], timeout=120,
-                             check=False, stdout=subprocess.PIPE,
-                             stderr=subprocess.DEVNULL, text=True).stdout
+        out = subprocess.run(
+            ["apkget", "list", pkg],
+            timeout=120,
+            check=False,
+            stdout=subprocess.PIPE,
+            stderr=subprocess.DEVNULL,
+            text=True,
+        ).stdout
         entries = json.loads(out)
     except Exception as e:
         log(f"  apkget check failed for {pkg}: {e}")
@@ -102,9 +126,14 @@ def log(msg):
 
 def targets():
     """Yield (constants_path, package, [targets]) for every patched app."""
-    files = sorted(glob.glob(os.path.join(
-        ROOT, "patches", "src", "main", "kotlin", "**", "shared", "Constants.kt"),
-        recursive=True))
+    files = sorted(
+        glob.glob(
+            os.path.join(
+                ROOT, "patches", "src", "main", "kotlin", "**", "shared", "Constants.kt"
+            ),
+            recursive=True,
+        )
+    )
     for path in files:
         with open(path, encoding="utf-8") as f:
             text = f.read()
@@ -124,11 +153,21 @@ def main():
             continue
         log(f"CHECK {pkg} (current: {', '.join(current)}) ...")
         play = play_version(pkg, current)
-        entry = {"package": pkg, "current": current, "play": play,
-                 "update_available": False}
+        entry = {
+            "package": pkg,
+            "current": current,
+            "play": play,
+            "update_available": False,
+        }
         if play is None or play in current or not is_newer(play, current):
-            log(f"  -> {play or 'unknown'}: "
-                f"{'up-to-date' if play in current else 'skip'}")
+            log(
+                f"  -> {play or 'unknown'}: "
+                f"{'up-to-date' if play in current else 'skip'}"
+            )
+        elif pkg in CAPPED:
+            cap, reason = CAPPED[pkg]
+            entry["capped"] = f"{cap} ({reason})"
+            log(f"  -> {play}: capped at {cap} ({reason}), not bumpable")
         else:
             log(f"  -> {play}: NEW")
             entry["update_available"] = True
@@ -136,8 +175,10 @@ def main():
             entry["mirrors"] = mirrors
             if mirrors:
                 have = sorted(s for s, ok in mirrors.items() if ok)
-                log(f"  Mirrors with {play}: "
-                    f"{', '.join(have) if have else 'none yet (manual dl or Play creds needed)'}")
+                log(
+                    f"  Mirrors with {play}: "
+                    f"{', '.join(have) if have else 'none yet (manual dl or Play creds needed)'}"
+                )
             else:
                 log("  Mirrors: unchecked (no apkget)")
         summary.append(entry)

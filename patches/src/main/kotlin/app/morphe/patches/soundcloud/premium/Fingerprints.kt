@@ -50,12 +50,18 @@ object GetCurrentConsumerPlanFingerprint : Fingerprint(
 
 // Offboarding / transitions
 
-/** Matches `DefaultConfigurationUpdatesLifecycleObserver.b(RootActivity)` — observes plan changes and triggers transition UI. */
+/**
+ * Matches `DefaultConfigurationUpdatesLifecycleObserver.a()` — observes
+ * plan changes and triggers transition UI.
+ * (Was `b(RootActivity)` in 2026.09.09; the interface dropped the
+ * RootActivity parameter and renamed the methods in 2026.12.04,
+ * same subscription body.)
+ */
 object ConfigurationUpdatesLifecycleObserverFingerprint : Fingerprint(
     definingClass = "Lcom/soundcloud/android/configuration/DefaultConfigurationUpdatesLifecycleObserver;",
-    name = "b",
+    name = "a",
     returnType = "V",
-    parameters = listOf("Lcom/soundcloud/android/architecture/view/RootActivity;"),
+    parameters = emptyList(),
 )
 
 // Ad blocking

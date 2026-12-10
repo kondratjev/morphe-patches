@@ -54,6 +54,8 @@ jobs:
                   st = "unknown"
               elif play in e["current"]:
                   st = "up-to-date"
+              elif e.get("capped"):
+                  st = f"capped at {e['capped']}"
               elif m.is_newer(play, e["current"]):
                   st = "NEW"
               else:

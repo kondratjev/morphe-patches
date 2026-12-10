@@ -1,3 +1,47 @@
+## [1.30.0-dev.1](https://github.com/kondratjev/morphe-patches/compare/v1.29.4-dev.4...v1.30.0-dev.1) (2026-12-10)
+
+### 🐛 Bug Fixes
+
+* **pillo:** stop profile callback resetting settings ([daaa7f7](https://github.com/kondratjev/morphe-patches/commit/daaa7f729d28355b20d1a3eab6e06df916e9248d))
+
+### ✨ New Features
+
+* **soundcloud:** ignore device limit; preserve analytics shutdown ([9d46daf](https://github.com/kondratjev/morphe-patches/commit/9d46dafa6bda2b5a8b34f323fccaa178873d91d7))
+
+## [1.29.4-dev.4](https://github.com/kondratjev/morphe-patches/compare/v1.29.4-dev.3...v1.29.4-dev.4) (2026-12-10)
+
+### 🚀 Updated App Support
+
+* **soundcloud:** update to 2026.12.04-release ([2b71984](https://github.com/kondratjev/morphe-patches/commit/2b719849ac5c9a464f859b5690c9931e32ef6279))
+
+## [1.29.4-dev.3](https://github.com/kondratjev/morphe-patches/compare/v1.29.4-dev.2...v1.29.4-dev.3) (2026-12-10)
+
+### 🐛 Bug Fixes
+
+* **parcels:** note 3.0.11 as max supported version ([2d23526](https://github.com/kondratjev/morphe-patches/commit/2d235262b2d14b001220fda568747efd525c732e))
+
+## [1.29.4-dev.2](https://github.com/kondratjev/morphe-patches/compare/v1.29.4-dev.1...v1.29.4-dev.2) (2026-12-10)
+
+### 🐛 Bug Fixes
+
+* fail loudly in single-target analytics patches ([575b1bc](https://github.com/kondratjev/morphe-patches/commit/575b1bc47e15f4dc4ff56a3da371d7156a777075)), closes [#92](https://github.com/kondratjev/morphe-patches/issues/92)
+
+### 🚀 Updated App Support
+
+* **medisafe:** update to 9.53.0 ([17f746f](https://github.com/kondratjev/morphe-patches/commit/17f746fff2776b9ff4024534aa3dba88f6878331))
+* **pillo:** update to 0.6.30 ([772e32e](https://github.com/kondratjev/morphe-patches/commit/772e32ee2458fe64f3a563ac7e085f5023d2e081))
+
+## [1.29.4-dev.1](https://github.com/kondratjev/morphe-patches/compare/v1.29.3...v1.29.4-dev.1) (2026-12-10)
+
+### 🐛 Bug Fixes
+
+* **lyfta:** make patched YouTube Music button work on 1.614 ([2e20540](https://github.com/kondratjev/morphe-patches/commit/2e205402dcf475b4141e1872669677ac1e6244d1)), closes [#92](https://github.com/kondratjev/morphe-patches/issues/92)
+
+### 🚀 Updated App Support
+
+* **fatsecret:** update to 11.11.0.1 ([5c2ca4b](https://github.com/kondratjev/morphe-patches/commit/5c2ca4be68868574562511ab6fff1f8c7bdccfe9))
+* **yazio:** update to 26.49.0 ([197cc21](https://github.com/kondratjev/morphe-patches/commit/197cc21a989e78acd108d0b362011a04a4722611)), closes [#87](https://github.com/kondratjev/morphe-patches/issues/87)
+
 ## [1.29.3](https://github.com/kondratjev/morphe-patches/compare/v1.29.2...v1.29.3) (2026-11-26)
 
 ### 🐛 Bug Fixes

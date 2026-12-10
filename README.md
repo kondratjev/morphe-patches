@@ -19,14 +19,14 @@ Or manually add this repository URL in Morphe Manager → Sources:
 ## 🩹 Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.29.3](https://github.com/kondratjev/morphe-patches/releases/tag/v1.29.3)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;21 patches total
+> **[v1.30.0-dev.1](https://github.com/kondratjev/morphe-patches/releases/tag/v1.30.0-dev.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;22 patches total
 <details open>
 <summary>📦 Pillo&nbsp;&nbsp;•&nbsp;&nbsp;4 patches</summary>
 <br>
 
 **🎯 Supported versions:**
 
-| 0.6.28 |
+| 0.6.30 |
 | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
@@ -39,12 +39,12 @@ Or manually add this repository URL in Morphe Manager → Sources:
 </details>
 
 <details open>
-<summary>📦 SoundCloud&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
+<summary>📦 SoundCloud&nbsp;&nbsp;•&nbsp;&nbsp;4 patches</summary>
 <br>
 
 **🎯 Supported versions:**
 
-| 2026.09.09-release |
+| 2026.12.04-release |
 | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
@@ -52,6 +52,7 @@ Or manually add this repository URL in Morphe Manager → Sources:
 | [Disable analytics](#disable-analytics) | Disables SoundCloud's analytics. |  |
 | [Disable consent popup](#disable-consent-popup) | Disables the OneTrust consent/cookies popup on first launch. |  |
 | [Enable SoundCloud Go](#enable-soundcloud-go) | Enables SoundCloud Go premium features. |  |
+| [Ignore device limit](#ignore-device-limit) | Skips the device registration handshake at sign-in and ignores the past-limit state, so signing in on a new device is not refused and an existing session is not revoked on configuration refresh. This install stays unregistered in SoundCloud's device list. |  |
 
 </details>
 
@@ -61,7 +62,7 @@ Or manually add this repository URL in Morphe Manager → Sources:
 
 **🎯 Supported versions:**
 
-| 11.10.0.3 |
+| 11.11.0.1 |
 | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
@@ -109,7 +110,7 @@ Or manually add this repository URL in Morphe Manager → Sources:
 
 **🎯 Supported versions:**
 
-| 9.52.1 |
+| 9.53.0 |
 | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
@@ -159,7 +160,7 @@ Or manually add this repository URL in Morphe Manager → Sources:
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
-| [Unlock Premium](#unlock-premium) | Unlocks premium features. |  |
+| [Unlock Premium](#unlock-premium) | Unlocks premium features (3.0.11 max — 4.x verifies Play Integrity server-side and rejects resigned installs). |  |
 
 </details>
 
@@ -169,7 +170,7 @@ Or manually add this repository URL in Morphe Manager → Sources:
 
 **🎯 Supported versions:**
 
-| 26.47.2 |
+| 26.49.0 |
 | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
