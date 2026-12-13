@@ -1,3 +1,9 @@
+## [1.30.1](https://github.com/kondratjev/morphe-patches/compare/v1.30.0...v1.30.1) (2026-12-13)
+
+### 🚀 Updated App Support
+
+* **pillo:** update to 0.6.31 ([d3e5ae6](https://github.com/kondratjev/morphe-patches/commit/d3e5ae6f401b6ba278613ab6b35019c129609840))
+
 ## [1.30.1-dev.1](https://github.com/kondratjev/morphe-patches/compare/v1.30.0...v1.30.1-dev.1) (2026-12-13)
 
 ### 🚀 Updated App Support
