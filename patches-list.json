@@ -488,7 +488,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "4.24.1",
+              "version": "4.25.2",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -568,7 +568,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "26.49.0",
+              "version": "26.50.4",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
