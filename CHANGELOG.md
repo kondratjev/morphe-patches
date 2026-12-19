@@ -1,3 +1,9 @@
+## [1.30.2](https://github.com/kondratjev/morphe-patches/compare/v1.30.1...v1.30.2) (2026-12-19)
+
+### 🚀 Updated App Support
+
+* **ornament,yazio:** update to 4.25.2 and 26.50.4 ([d6048e3](https://github.com/kondratjev/morphe-patches/commit/d6048e34f81bf827c59d32d4d63b466ae077063c))
+
 ## [1.30.2-dev.1](https://github.com/kondratjev/morphe-patches/compare/v1.30.1...v1.30.2-dev.1) (2026-12-19)
 
 ### 🚀 Updated App Support
