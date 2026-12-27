@@ -2,6 +2,7 @@ package app.morphe.patches.hallouminati.premium
 
 import app.morphe.patcher.patch.PatchException
 import app.morphe.patcher.patch.rawResourcePatch
+import app.morphe.patches.all.pairip.license.disableLicenseCheckPatch
 import app.morphe.patches.hallouminati.shared.Constants.COMPATIBILITY_HALLOUMINATI
 
 /**
@@ -25,6 +26,10 @@ val unlockPremiumPatch = rawResourcePatch(
     description = "Unlocks Hallouminati Adept features on the client side. Server-gated content (full guide chapters) may still be limited.",
 ) {
     compatibleWith(COMPATIBILITY_HALLOUMINATI)
+
+    // PairIP license/installer check rejects resigned installs with a
+    // "Get this app from Google Play" dialog — apply before the JS patch runs.
+    dependsOn(disableLicenseCheckPatch)
 
     execute {
         // Locate the hashed entry bundle via index.html.
