@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-27T09:46:51",
-  "description": "## [1.31.0-dev.1](https://github.com/kondratjev/morphe-patches/compare/v1.30.2...v1.31.0-dev.1) (2026-12-27)\n\n### ✨ New Features\n\n* **hallouminati:** add Unlock Premium patch for 1.0.4 ([88e62f3](https://github.com/kondratjev/morphe-patches/commit/88e62f3daffe50a07b3d0e632ddc741abe5d4767))",
-  "download_url": "https://github.com/kondratjev/morphe-patches/releases/download/v1.31.0-dev.1/patches-1.31.0-dev.1.mpp",
+  "created_at": "2026-12-27T10:07:02",
+  "description": "## [1.31.0-dev.2](https://github.com/kondratjev/morphe-patches/compare/v1.31.0-dev.1...v1.31.0-dev.2) (2026-12-27)\n\n### ✨ New Features\n\n* **hallouminati:** MicroG support + PairIP dependency ([6b47edf](https://github.com/kondratjev/morphe-patches/commit/6b47edf686085a562307d9400d4377ced9ec6edb))",
+  "download_url": "https://github.com/kondratjev/morphe-patches/releases/download/v1.31.0-dev.2/patches-1.31.0-dev.2.mpp",
   "signature_download_url": "",
-  "version": "1.31.0-dev.1"
+  "version": "1.31.0-dev.2"
 }

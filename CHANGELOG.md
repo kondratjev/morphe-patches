@@ -1,3 +1,9 @@
+## [1.31.0-dev.2](https://github.com/kondratjev/morphe-patches/compare/v1.31.0-dev.1...v1.31.0-dev.2) (2026-12-27)
+
+### ✨ New Features
+
+* **hallouminati:** MicroG support + PairIP dependency ([6b47edf](https://github.com/kondratjev/morphe-patches/commit/6b47edf686085a562307d9400d4377ced9ec6edb))
+
 ## [1.31.0-dev.1](https://github.com/kondratjev/morphe-patches/compare/v1.30.2...v1.31.0-dev.1) (2026-12-27)
 
 ### ✨ New Features
