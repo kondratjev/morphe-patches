@@ -19,7 +19,7 @@ Or manually add this repository URL in Morphe Manager → Sources:
 ## 🩹 Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.30.2](https://github.com/kondratjev/morphe-patches/releases/tag/v1.30.2)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;22 patches total
+> **[v1.31.0-dev.4](https://github.com/kondratjev/morphe-patches/releases/tag/v1.31.0-dev.4)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;24 patches total
 <details open>
 <summary>📦 Pillo&nbsp;&nbsp;•&nbsp;&nbsp;4 patches</summary>
 <br>
@@ -62,7 +62,7 @@ Or manually add this repository URL in Morphe Manager → Sources:
 
 **🎯 Supported versions:**
 
-| 11.11.0.1 |
+| 11.11.1.2 |
 | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
@@ -70,6 +70,22 @@ Or manually add this repository URL in Morphe Manager → Sources:
 | [Disable community tab](#disable-community-tab) | Hides the News/Community tab from the bottom navigation. |  |
 | [Disable force update dialog](#disable-force-update-dialog) | Makes the 'App must update' dialog skippable. |  |
 | [Unlock Premium](#unlock-premium) | Unlocks all FatSecret Gold features and hides the Premium tab. |  |
+
+</details>
+
+<details open>
+<summary>📦 Hallouminati&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
+<br>
+
+**🎯 Supported versions:**
+
+| 1.0.4 |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [MicroG support](#microg-support) | Fixes Google sign-in on patched builds: routes Google services through MicroG-RE and reports the original certificate to Firebase. Requires MicroG-RE with a Google account. |  |
+| [Unlock Premium](#unlock-premium) | Unlocks Hallouminati Adept features on the client side. Server-gated content (full guide chapters) may still be limited. |  |
 
 </details>
 

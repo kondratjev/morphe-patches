@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.30.2",
+  "version": "1.31.0-dev.4",
   "patches": [
     {
       "name": "Change version code",
@@ -110,7 +110,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "11.11.0.1",
+              "version": "11.11.1.2",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -162,7 +162,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "11.11.0.1",
+              "version": "11.11.1.2",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -241,6 +241,34 @@
           "targets": [
             {
               "version": "2026.12.04-release",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "MicroG support",
+      "description": "Fixes Google sign-in on patched builds: routes Google services through MicroG-RE and reports the original certificate to Firebase. Requires MicroG-RE with a Google account.",
+      "default": false,
+      "dependencies": [
+        "ResourcePatch"
+      ],
+      "compatiblePackages": [
+        {
+          "packageName": "app.hallouminati",
+          "name": "Hallouminati",
+          "description": null,
+          "apkFileType": null,
+          "appIconColor": "#3B6CE0",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "1.0.4",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -346,7 +374,35 @@
           "signatures": null,
           "targets": [
             {
-              "version": "11.11.0.1",
+              "version": "11.11.1.2",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock Premium",
+      "description": "Unlocks Hallouminati Adept features on the client side. Server-gated content (full guide chapters) may still be limited.",
+      "default": true,
+      "dependencies": [
+        "BytecodePatch"
+      ],
+      "compatiblePackages": [
+        {
+          "packageName": "app.hallouminati",
+          "name": "Hallouminati",
+          "description": null,
+          "apkFileType": null,
+          "appIconColor": "#3B6CE0",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "1.0.4",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
