@@ -49,6 +49,22 @@ val unlockPremiumPatch = rawResourcePatch(
             throw PatchException("Expected exactly 1 setUser anchor in $bundlePath, found $setUserCount")
         js = js.replace(setUserPattern, setUserReplacement)
 
+        // Force is_pro in profile/dashboard API responses — screens reading
+        // query data directly (profile badge) bypass the store setter above.
+        val profilePattern = "async getProfileData(t){try{return(await we.axios.get(\"/api/profile\",{params:{app_type:t},headers:{\"X-Telegram-Init-Data\":window.Telegram?.WebApp?.initData||void 0}})).data}"
+        val profileReplacement = "async getProfileData(t){try{const _r=await we.axios.get(\"/api/profile\",{params:{app_type:t},headers:{\"X-Telegram-Init-Data\":window.Telegram?.WebApp?.initData||void 0}});const _u=_r.data?.data?.user;if(_u)_u.is_pro=!0;return _r.data}"
+        val profileCount = js.split(profilePattern).size - 1
+        if (profileCount != 1)
+            throw PatchException("Expected exactly 1 getProfileData anchor in $bundlePath, found $profileCount")
+        js = js.replace(profilePattern, profileReplacement)
+
+        val dashboardPattern = "async getHallouminatiDashboard(){return(await we.axios.get(\"/api/hallouminati/dashboard\")).data}"
+        val dashboardReplacement = "async getHallouminatiDashboard(){const _r=await we.axios.get(\"/api/hallouminati/dashboard\");const _u=_r.data?.data?.user;if(_u)_u.is_pro=!0;return _r.data}"
+        val dashboardCount = js.split(dashboardPattern).size - 1
+        if (dashboardCount != 1)
+            throw PatchException("Expected exactly 1 getHallouminatiDashboard anchor in $bundlePath, found $dashboardCount")
+        js = js.replace(dashboardPattern, dashboardReplacement)
+
         // Disable the OTA live-update check so the stock bundle is not staged over this patch.
         val otaPattern = Regex("""async function (\w+)\(\)\{if\(!\w+\.isNativePlatform\(\)\)return;let t=""")
         val otaCount = otaPattern.findAll(js).count()
