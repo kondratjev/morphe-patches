@@ -1,3 +1,9 @@
+## [1.31.0-dev.4](https://github.com/kondratjev/morphe-patches/compare/v1.31.0-dev.3...v1.31.0-dev.4) (2026-12-27)
+
+### 🚀 Updated App Support
+
+* **fatsecret:** update to 11.11.1.2 ([e8899e2](https://github.com/kondratjev/morphe-patches/commit/e8899e29070bf95b4764882f74b3eb952e2b14d0))
+
 ## [1.31.0-dev.3](https://github.com/kondratjev/morphe-patches/compare/v1.31.0-dev.2...v1.31.0-dev.3) (2026-12-27)
 
 ### ✨ New Features
