@@ -359,6 +359,32 @@
     },
     {
       "name": "Unlock Premium",
+      "description": "Unlocks Hallouminati Adept features on the client side. Server-gated content (full guide chapters) may still be limited.",
+      "default": true,
+      "dependencies": [],
+      "compatiblePackages": [
+        {
+          "packageName": "app.hallouminati",
+          "name": "Hallouminati",
+          "description": null,
+          "apkFileType": null,
+          "appIconColor": "#3B6CE0",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "1.0.4",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock Premium",
       "description": "Unlocks all premium features (20.8.0 max — newer versions ship PairIP).",
       "default": true,
       "dependencies": [],
