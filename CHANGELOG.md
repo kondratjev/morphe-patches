@@ -1,3 +1,9 @@
+## [1.31.0-dev.3](https://github.com/kondratjev/morphe-patches/compare/v1.31.0-dev.2...v1.31.0-dev.3) (2026-12-27)
+
+### ✨ New Features
+
+* **hallouminati:** force is_pro in profile/dashboard responses ([6ba30cc](https://github.com/kondratjev/morphe-patches/commit/6ba30cc49b21664db41a673639e2d654183bf64a))
+
 ## [1.31.0-dev.2](https://github.com/kondratjev/morphe-patches/compare/v1.31.0-dev.1...v1.31.0-dev.2) (2026-12-27)
 
 ### ✨ New Features
