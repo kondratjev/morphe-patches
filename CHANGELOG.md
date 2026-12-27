@@ -1,3 +1,15 @@
+## [1.31.0](https://github.com/kondratjev/morphe-patches/compare/v1.30.2...v1.31.0) (2026-12-27)
+
+### ✨ New Features
+
+* **hallouminati:** add Unlock Premium patch for 1.0.4 ([88e62f3](https://github.com/kondratjev/morphe-patches/commit/88e62f3daffe50a07b3d0e632ddc741abe5d4767))
+* **hallouminati:** force is_pro in profile/dashboard responses ([6ba30cc](https://github.com/kondratjev/morphe-patches/commit/6ba30cc49b21664db41a673639e2d654183bf64a))
+* **hallouminati:** MicroG support + PairIP dependency ([6b47edf](https://github.com/kondratjev/morphe-patches/commit/6b47edf686085a562307d9400d4377ced9ec6edb))
+
+### 🚀 Updated App Support
+
+* **fatsecret:** update to 11.11.1.2 ([e8899e2](https://github.com/kondratjev/morphe-patches/commit/e8899e29070bf95b4764882f74b3eb952e2b14d0))
+
 ## [1.31.0-dev.4](https://github.com/kondratjev/morphe-patches/compare/v1.31.0-dev.3...v1.31.0-dev.4) (2026-12-27)
 
 ### 🚀 Updated App Support
