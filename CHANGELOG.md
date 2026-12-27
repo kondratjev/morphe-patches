@@ -1,3 +1,9 @@
+## [1.31.0-dev.1](https://github.com/kondratjev/morphe-patches/compare/v1.30.2...v1.31.0-dev.1) (2026-12-27)
+
+### ✨ New Features
+
+* **hallouminati:** add Unlock Premium patch for 1.0.4 ([88e62f3](https://github.com/kondratjev/morphe-patches/commit/88e62f3daffe50a07b3d0e632ddc741abe5d4767))
+
 ## [1.30.2](https://github.com/kondratjev/morphe-patches/compare/v1.30.1...v1.30.2) (2026-12-19)
 
 ### 🚀 Updated App Support
